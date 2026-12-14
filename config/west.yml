@@ -2,15 +2,15 @@ manifest:
   remotes:
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
-    - name: englmaxi
-      url-base: https://github.com/englmaxi
+    - name: GarrettFaucher
+      url-base: https://github.com/GarrettFaucher
   projects:
     - name: zmk
       remote: zmkfirmware
       revision: main
       import: app/west.yml
-    - name: zmk-dongle-display
-      remote: englmaxi
-      revision: main # use 'v0.3' instead of 'main' if you use have pinned zmk to 'v0.3' or below
+    - name: zmk-dongle-display-091-oled
+      remote: GarrettFaucher
+      revision: main
   self:
     path: config
